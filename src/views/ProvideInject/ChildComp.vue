@@ -2,7 +2,7 @@
 import { inject } from 'vue';
 const themeColor = inject("theme")
 
-const counter = inject("counter")
+const counter = inject("counter123")
 </script>
 
 <template>

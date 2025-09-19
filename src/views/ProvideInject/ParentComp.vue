@@ -6,11 +6,10 @@ const themeColor = ref("blue")
 provide("theme",themeColor)
 
 const counter = ref(0)
-provide("counter",counter)
+provide("counter123",counter)
 
 </script>
 
 <template>
-
 <ChildComp />
 </template>

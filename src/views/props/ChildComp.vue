@@ -10,6 +10,6 @@ const bedeBehesh = defineEmits(['tagheer']);
     <h1>Child Component</h1>
     <!-- <p>Message from Parent: {{ message }}</p> -->
   <hr>
-    <button @click="bedeBehesh('tagheer', 'Hello from Child Component')">Update</button>
+    <button @click="bedeBehesh('tagheer','salamsalam')">Update</button>
   </div>
 </template>

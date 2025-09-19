@@ -1,9 +1,13 @@
 <script setup>
-import ParentComp from './views/ProvideInject/ParentComp.vue';
+import MainToDo from './views/todoApp/MainToDo.vue';
+
+
 
 </script>
 <template>
 <main>
-  <ParentComp />
+
+  <MainToDo />
+
 </main>
 </template>

@@ -14,6 +14,7 @@ const handleChange = (newMessage) => {
   <div>
     <h1>Parent Component</h1>
     <p>Message: {{ parentMessage }}</p>
+    <button @click="handleChange('byebye')">parent</button>
     <!-- <ChildComp v-bind:message="parentMessage" /> -->
     <ChildComp v-on:tagheer="handleChange" />
   </div>
